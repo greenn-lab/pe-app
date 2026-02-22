@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Noto Sans KR', system-ui, sans-serif;
+  background-color: #f5f5f5;
+  color: #1a1a1a;
+}

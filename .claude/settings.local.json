@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create vite@latest . -- --template react-ts --yes 2>&1)",
+      "Bash(npm run format 2>&1)",
+      "Bash(npm run build 2>&1)",
+      "Bash(npm run build --prefix /Users/green/projects/pe-app 2>&1)",
+      "Bash(gh auth status 2>&1)"
+    ]
+  }
+}
